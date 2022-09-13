@@ -1,1 +1,30 @@
-First journal entry - R4R - Due Sept 14
+Roots for Resilience
+Journal Entry #1
+Alexandra Lalor
+Due: 2022-09-14
+
+- Format
+    - What did you learn this week?
+    - How did you apply what you learned?
+    - What were your successes?
+    - What were your challenges?
+    - What will you do next?
+    - How could this be applicable to your research/lab/department?*
+
+*What we learned:*
+These past few weeks we've been learning about open science, FAIR principles, and CARE principles across fields of data science. While I've heard about each of these principles, I never spent much time to look at the definitions and how they apply to real open science practices.
+
+*How I applied what we learned:*
+The project I'm trying to apply these principles to is my Masters thesis project - an experimental study of how heatwaves and drought limit tree seedling survival. At this stage of the process, I have finished data collection and am in the stage of analysis and statistics. As I work on statistics, I'm trying to keep good documentation of my work to make things as transparent as possible.
+
+*Successes:*
+While some of the FAIR data principles seem to apply after data collection/analysis has been completed (such as getting an identifier and licensing), other FAIR principles can be applied by using good documentation to go back to. I've been focusing on describing my code well to ensure it is reusable. Using one data collection format, I have been processing the data entirely in R (cleaning, QAQC, analysis, and visualizing). My code has been getting messy and intertwined, so I've gone back over different steps and started cleaning up code by separating/combining scripts and adding comments to almost every line of code. Going back over my code has made it much more logical so that other people can follow along, and has also kept me organized. So far I've found the process very useful! 
+
+*Challenges:*
+One challenge I'm finding is how to organize my thoughts and trails with analysis. I don't really know what analysis is useful or necessary for my study, but right now I'm playing around with different tools and trying out techniques. According to FAIR principles, I would want to make all my efforts transparent and keep many versions of my code and my process. But when is it appropriate  to start this record? Right now my process is messy and not well formulated... is this useful to record and document? For instance, to show the analysis that didn't work well? Or would I try to figure out all the right steps first, and then go back to clean up only the most relevant information? I also think it would be incredibly time consuming to document all my errors, so I'm inclined to only document the final analysis.
+
+*Up next:*
+Up next in my project is to continue analysis and write out clean stats to use in my paper. I'm a little confused about the process, and I'm sure my code will initially reflect that. I hope that, as I learn more, I can go back and make things clear in my code as well.
+
+*Applicability to my lab:*
+All of what I learn here has been applied to my specific research project. I share the results of my graphs and analysis with my lab, but I haven't yet shared the code that I've used to get there. It would probably be a good idea to show this process to my lab, and get feedback on the transparency of my work. 
