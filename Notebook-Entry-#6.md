@@ -1,1 +1,13 @@
-d
+### Alexandra Lalor
+### 2022-10-19
+
+**What we learned:**
+
+
+**How I applied what we learned:**
+
+
+**Successes:**
+
+
+**Challenges:**
