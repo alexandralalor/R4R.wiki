@@ -11,8 +11,8 @@
 
 **Challenges:**
 
-
-****Final Project Goals:****
+_______________________
+**Final Project Goals:**
 
 **Short Term** _(update each week)_
 
