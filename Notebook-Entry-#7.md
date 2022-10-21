@@ -12,13 +12,14 @@
 **Challenges:**
 
 
-**Final Project Goals:**
-**Short Term** (update each week)
+****Final Project Goals:****
+
+**Short Term** _(update each week)_
 
 
-**Medium Term** (amend as needed)
+**Medium Term** _(amend as needed)_
 
 
-**Long Term** (amend if needed)
+**Long Term** _(amend if needed)_
 
 
