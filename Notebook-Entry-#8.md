@@ -1,20 +1,20 @@
 ### Alexandra Lalor
-### Due: 2022-11-02
+### 2022-11-02
 
 **What we learned:**
-
+This week was a crash course on docker and containers! It was honestly a little overwhelming.
 
 **How I applied what we learned:**
-
-**Successes:**
+This was my first exposure to containers and I still feel I have a lot to learn before I can apply it to my own work.
 
 **Challenges:**
+I had trouble following along with everything during the lesson, and I felt it was a little fast paced with a lot of new content and ideas to absorb. Also, I wish I had a dual screen during the meeting, because trying to follow along on my laptop with a split screen made things small and hard to follow. I think I'll have to rewatch this lecture to fully understand everything in the lesson.
 
 _______________________
 **Final Project Goals:**
 
 **Short Term** _(update each week)_
-This week, I will be writing up methods and results for my thesis. In this process, I will write out a brief review of methods for the photo process. This will be a good start to write out a more detailed tutorial later on.
+Last week, I reviewed the methods to for my photo analysis. This week, I will make sure all the code is on my github account. I'll need to fork code from my collaborators to make sure it is accessible on my account and to my lab.
 
 **Medium Term** _(amend as needed)_
 I need to walk through again how I did the photos processing analysis, so that I can work out details I might have forgotten. I'd like to video record how I do this process so I have a record to share and refer to.
