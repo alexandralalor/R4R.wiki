@@ -2,13 +2,16 @@
 ### 2022-11-02
 
 **What we learned:**
-This week was a crash course on docker and containers! It was honestly a little overwhelming.
+
 
 **How I applied what we learned:**
-This was my first exposure to containers and I still feel I have a lot to learn before I can apply it to my own work.
+
+
+**Successes:**
+
 
 **Challenges:**
-I had trouble following along with everything during the lesson, and I felt it was a little fast paced with a lot of new content and ideas to absorb. Also, I wish I had a dual screen during the meeting, because trying to follow along on my laptop with a split screen made things small and hard to follow. I think I'll have to rewatch this lecture to fully understand everything in the lesson.
+
 
 _______________________
 **Final Project Goals:**
