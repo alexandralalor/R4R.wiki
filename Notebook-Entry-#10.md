@@ -2,22 +2,19 @@
 ### 2022-11-16
 
 **What we learned:**
-This week we just talked about our projects, where we were, what questions we had, and how we could move forward in the next week.
+This week we got into groups to discuss our projects and presentations.
 
 **How I applied what we learned:**
-I was able to use advice from this session to start working on communication and documentation of my project for my lab group.
+I developed a presentation outline with my project partners and we divvied up slides to edit. We agreed to practice the slide set during our Tuesday R4R meeting.
 
 **Successes:**
-Videos are starting to be made! The video recordings will be helpful if anyone wants to go back and remind themselves of the steps I took.
+I edited the slides I was assigned, and I feel ready for our practice session.
 
-**Challenges:**
-I will need to find the most clear and concise way to communicate my methods. For the in-person presentation, I want and in-person discussion rather than watching the video recordings I'm making, so I still need to work through this structure. 
-
-_______________________
+___________________
 **Final Project Goals:**
 
 **Short Term** _(update each week)_
-Last week, I forked code from my collaborators onto my own GitHub account and I made a video recording the background logic for how the code was developed. This week, I will continue to make videos recording the photo process, and start editing everything to be as concise and clear as possible.
+Last week, I put together some videos and documentation for my upcoming presentation. I also scheduled my presentation for R4R. This week, I will continue to make videos recording the photo process, and start editing everything to be as concise and clear as possible.
 
 **Medium Term** _(amend as needed)_
 I started working on these goals last week. I will continue to record and edit vides so I have a record to share and refer to.
