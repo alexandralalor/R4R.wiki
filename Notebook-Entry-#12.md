@@ -1,13 +1,6 @@
 ### Alexandra Lalor
 ### 2022-11-30
 
-**What we learned:**
-This week we all presented our work!
-
-**Successes:**
-I felt good about our overall presentation, and it was great to see everyone else's work.
-
-___________________
 **Final Project Goals:**
 
 **Short Term** _(update each week)_
